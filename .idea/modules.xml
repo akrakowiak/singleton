@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/01-singleton-akrakowiak.iml" filepath="$PROJECT_DIR$/.idea/01-singleton-akrakowiak.iml" />
+      <module fileurl="file://$PROJECT_DIR$/singleton/singleton.iml" filepath="$PROJECT_DIR$/singleton/singleton.iml" />
+      <module fileurl="file://$PROJECT_DIR$/singletonenum/singletonenum.iml" filepath="$PROJECT_DIR$/singletonenum/singletonenum.iml" />
+      <module fileurl="file://$PROJECT_DIR$/singletonseriazable/singletonseriazable.iml" filepath="$PROJECT_DIR$/singletonseriazable/singletonseriazable.iml" />
+    </modules>
+  </component>
+</project>
